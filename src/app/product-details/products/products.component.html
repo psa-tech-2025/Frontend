@@ -1,0 +1,39 @@
+<p>products works!</p>
+<!-- <app-product-details [productname]="products" (productDetails)="prodetails('$event')"></app-product-details> -->
+<h3>Child Component</h3>
+    <!-- <ng-content></ng-content> -->
+
+    <div class="add-form">
+        <input type="text" placeholder="product-name" [(ngModel)]="newProduct.name">
+        <input type="text" placeholder="product price" [(ngModel)]="newProduct.price">
+        <button (click)="addproduct()"> Add</button>
+    </div>
+    <table border="1" cellpadding="8">
+        <thead>
+             <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price (₹)</th>
+        <th>Actions</th>
+      </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let p of products">
+                <td>{{ p.id }}
+                    <input *ngIf="editProduct?.id === p.id" [(ngModel)]="editProduct.name">
+                </td>
+                <td> {{p.name}}
+                      <input *ngIf="editProduct?.id === p.id" type="number" [(ngModel)]="editProduct.price">
+                </td>
+                <td> {{p.price}}</td>
+                <td>
+                     <button *ngIf="editProduct?.id !== p.id" (click)="startEdit(p)">Edit</button>
+                     <button *ngIf="editProduct?.id === p.id" (click)="saveEdit()">Save</button>
+                     <button *ngIf="editProduct?.id === p.id" (click)="cancelEdit()">Cancel</button>
+                     <button (click)="deleteProduct(p.id)">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+
+
+    </table>

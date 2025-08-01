@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 25000
+    },
+    {
+      "id": 2,
+      "name": "Mobile",
+      "price": 15000
+    },
+    {
+      "id": 3,
+      "name": "sdfd",
+      "price": "4345"
+    },
+    {
+      "id": 4,
+      "name": "fdfdf",
+      "price": "54545"
+    },
+    {
+      "id": 5,
+      "name": "sdsd",
+      "price": "65656"
+    }
+  ]
+}

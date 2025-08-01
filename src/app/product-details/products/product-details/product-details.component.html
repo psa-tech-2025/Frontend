@@ -1,0 +1,18 @@
+<p>product-details works!</p>
+
+<ul>
+    <li *ngFor="let produ of products">
+        {{produ.name}}
+    </li>
+</ul>
+<ul>
+  <li *ngFor="let item of products">
+    {{ item.name }} - {{ item.price }}
+  </li>
+</ul>
+
+<div>
+    <button (click)="Productdetais()">
+        details of product 
+    </button>
+</div>

@@ -1,0 +1,33 @@
+<p>user-details works!</p>
+
+<div>
+    <form #user="ngForm" (ngSubmit)="userdetails(user)"> 
+        <div>
+            <label for="">  name </label>
+            <input type="text" ngModel name="username">
+            <span *ngIf="user.submitted && user.controls['username']?.invalid" ></span>
+        </div>
+        <div>
+            <label for="">contact</label>
+            <input type="number" name="usercontact" ngModel>
+            <span *ngIf="user.submitted && user.controls['usercontact']?.invalid" ></span>
+
+        </div>
+        <button  type="submit"> submit</button>
+    </form>
+</div>
+
+<div>
+    <form [formGroup]="use" (ngSubmit)="usdetail()">
+        <div>
+            <label for=""> uname</label>
+            <input type="text" formControlName="usename">
+             <small *ngIf="use.controls['usename'].errors?.['required']">Name is required.</small>
+        </div>
+        <div>
+            <label for="">contact</label>
+            <input type="text" formControlName="contact">
+        </div>
+        <button type="submit"> click</button>
+    </form>
+</div>
