@@ -10,6 +10,7 @@ import { UserDetailsComponent } from './user-info/user-details/user-details.comp
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { TabledataComponent } from './users-table/tabledata/tabledata.component';
 import { HighlightDirective } from './Directive/highlight.directive';
+import { UseercrudComponent } from './crud/useercrud/useercrud.component';
 
 @NgModule({
   declarations: [
@@ -19,7 +20,8 @@ import { HighlightDirective } from './Directive/highlight.directive';
     ProductDetailsComponent,
     UserDetailsComponent,
     TabledataComponent,
-    HighlightDirective
+    HighlightDirective,
+    UseercrudComponent
   ],
   imports: [
     BrowserModule,
